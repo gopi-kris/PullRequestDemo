@@ -19,6 +19,6 @@
 8. Push the changes.
 
 ## Pull Request
-1) Go to Github repo
+1) Go to GitHub repo
 2) Click on Contribute --> Pull Request
 3) Owner should be able to merge request after reviewing the pull request.
